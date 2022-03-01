@@ -65,6 +65,6 @@ With this, when your mod is first loaded, it will then check its ebedded resourc
 
 There are some pitfalls that need to be respected with the static constructor. 
 
-Due to the way .Net handles its reference resolvements, only references that Eco has already loaded can be used here. Therefore it is advised to instead place any additional code into a separate method, and to call that method **after** the AssemblyResolve block.
+Due to the way .Net handles its reference resolvements, only references that Eco has already loaded can be used here. Therefore it is advised to instead place any additional code into a separate method, and to call that method **after** the `AssemblyResolve` block.
 
 This ensures that any calls to ModUtils.dll will occur once it has been registered to the AppDomain, and can therefore correctly resolve.

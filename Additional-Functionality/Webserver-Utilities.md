@@ -1,4 +1,4 @@
-ModUtils also allows for additions to Ecos web interface. However, using this functionality requires the use of a 3rd party library called [Harmony](https://github.com/pardeike/Harmony). This is not included as part of ModUitls, and as such it and its dependencies must be embedded as part of your mod. See `Loading additional libraries` on how to do this.
+ModUtils also allows for additions to Ecos web interface. However, using this functionality requires the use of a 3rd party library called [Harmony](https://github.com/pardeike/Harmony). This is not included as part of ModUtils, and as such it and its dependencies must be embedded as part of your mod. See `Loading additional libraries` on how to do this.
 
 **Serving static files**
 
